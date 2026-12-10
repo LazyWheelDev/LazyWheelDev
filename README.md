@@ -1,5 +1,5 @@
 <picture>
-  <img alt="LazyWheelDev. Some people want to change the future. I prefer to build it." src="assets/signature-personal.gif" width="100%">
+  <img alt="LazyWheelDev. Some people want to change the future. I prefer to build it." src="assets/signature-world.gif" width="100%">
 </picture>
 
 I'm an independent developer who likes making the things I wish already existed. I care about how people interact with technology, not just what the technology can do.
@@ -18,6 +18,8 @@ A collection of projects I'm building, experimenting with, or refining. The name
 
 ### Desktop, interfaces & companions
 
+<img src="assets/chapter-desktop.gif" alt="An illustrated digital workbench" width="100%">
+
 | Project | Description |
 | :--- | :--- |
 | **INK** | Animated desktop companion with a local behavior engine. |
@@ -29,6 +31,8 @@ A collection of projects I'm building, experimenting with, or refining. The name
 | **AK Design System** | A collection of interface components and interaction patterns. |
 
 ### Communication, media & gaming
+
+<img src="assets/chapter-media.gif" alt="An illustrated gaming and media workspace" width="100%">
 
 | Project | Description |
 | :--- | :--- |
@@ -42,6 +46,8 @@ A collection of projects I'm building, experimenting with, or refining. The name
 | **Yorimichi** | A Japanese-inspired vending machine simulation game. |
 
 ### Accessibility, learning & experimental systems
+
+<img src="assets/chapter-maker.gif" alt="An illustrated robotics and learning workspace" width="100%">
 
 | Project | Description |
 | :--- | :--- |
