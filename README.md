@@ -1,5 +1,5 @@
 <picture>
-  <img alt="LazyWheelDev. Some people want to change the future. I prefer to build it." src="assets/signature-hd.gif" width="100%">
+  <img alt="LazyWheelDev. Some people want to change the future. I prefer to build it." src="assets/signature-personal.gif" width="100%">
 </picture>
 
 I'm an independent developer who likes making the things I wish already existed. I care about how people interact with technology, not just what the technology can do.
